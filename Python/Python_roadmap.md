@@ -11,14 +11,14 @@
 * [ ] What is Python?
 * [ ] Python implementations
 
-  * [ ] CPython
-  * [ ] PyPy
+* [ ] CPython
+* [ ] PyPy
 * [ ] Installing Python
 * [ ] Running Python
 
-  * [ ] REPL
-  * [ ] `.py` files
-  * [ ] `python` command
+* [ ] REPL
+* [ ] `.py` files
+* [ ] `python` command
 * [ ] Indentation
 * [ ] Comments
 * [ ] Statements
