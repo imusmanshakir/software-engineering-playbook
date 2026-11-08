@@ -1,0 +1,218 @@
+| Phase | What to learn | Important technologies |
+|---|---|---|
+| 1 | Python, NumPy, linear algebra, probability and statistics | Python, NumPy |
+| 2 | Machine learning and neural networks | Scikit-learn, PyTorch |
+| 3 | Transformers, attention, embeddings and tokenization | PyTorch, Hugging Face |
+| 4 | Pretrained language models and inference | Transformers, Ollama |
+| 5 | Fine-tuning and model adaptation | LoRA, QLoRA, PEFT, TRL |
+| 6 | Model optimization | Quantization, distillation, pruning |
+| 7 | Production deployment | FastAPI, llama.cpp, ONNX, Docker |
+| 8 | Evaluation and monitoring | Benchmarks, latency, accuracy, MLOps |
+
+Phase 1 — Understanding AI and Large Language Models
+| Topic | What you'll learn |
+|---|---|
+| AI, ML, and deep learning | How these fields relate |
+| Neural networks | Layers, weights, activations, and learning |
+| Transformers | Attention, self-attention, and transformer architecture |
+| Tokenization | How text becomes tokens |
+| Next-token prediction | The fundamental generation process of autoregressive LLMs |
+| Embeddings | How information can be represented as vectors |
+| Context windows | The information available to a model during a request |
+| Inference and generation | How a trained model generates responses |
+| Model behavior | Sampling, temperature, hallucinations, and limitations |
+| Multimodal models | How models process combinations of text, images, audio, and other inputs |
+
+Phase 2 — LLM APIs and Application Development
+This is where we move from understanding AI to building with it.
+| Topic | What you'll learn |
+|---|---|
+| Model APIs | Connecting Python applications to different model providers |
+| Model selection | Choosing models based on quality, latency, cost, and capability |
+| Prompt engineering | Giving models clear instructions and relevant context |
+| Structured outputs | Getting responses that conform to defined schemas |
+| Streaming | Delivering generated content incrementally |
+| Error handling | Managing timeouts, rate limits, retries, and failed requests |
+| Tool and function calling | Allowing models to request external functions |
+| Conversation management | Managing messages, history, and context |
+| API security | Managing keys, credentials, and permissions |
+| Cost management | Estimating and tracking model usage |
+
+Phase 3 — Data Engineering for AI
+AI systems are only as useful as the information and data pipelines supporting them.
+Your original curriculum included data pipelines, but I would give this subject its own dedicated phase.
+| Topic | What you'll learn |
+|---|---|
+| Data ingestion | Collecting information from APIs, files, databases, and other sources |
+| Document processing | Extracting useful information from PDFs and other formats |
+| Data cleaning | Handling missing, duplicated, inconsistent, and malformed data |
+| Metadata | Organizing information with attributes and identifiers |
+| Data storage | Using relational databases, object storage, and other suitable systems |
+| Data pipelines | Building repeatable ingestion and transformation processes |
+| Incremental updates | Keeping stored knowledge synchronized with its sources |
+| Data access control | Respecting permissions when processing or retrieving information |
+| Data quality | Detecting errors and validating incoming information |
+
+Phase 4 — Retrieval-Augmented Generation and Knowledge Systems
+Now we'll learn how to build AI applications that answer questions using external information.
+| Topic | What you'll learn |
+|---|---|
+| RAG fundamentals | Why retrieval is used alongside LLMs |
+| Chunking | Dividing documents into searchable units |
+| Embeddings | Representing text for semantic retrieval |
+| Vector databases | Storing and searching vector representations |
+| Semantic search | Finding information based on meaning |
+| Hybrid retrieval | Combining semantic and keyword search |
+| Reranking | Improving the ordering of retrieved results |
+| Retrieval quality | Measuring whether the right information was found |
+| Grounded responses | Connecting answers to retrieved evidence |
+| Metadata filtering | Restricting retrieval by attributes and permissions |
+| Advanced RAG | Improving retrieval and generation pipelines |
+| Knowledge graphs | Representing entities and their relationships |
+| GraphRAG | Combining graph-based knowledge with retrieval and generation |
+| Living knowledge bases | Keeping knowledge current as source information changes |
+
+Phase 5 — AI Evaluation, Testing, and Reliability
+This phase should begin earlier in our practical work, alongside API development. We'll study its methods systematically here and continue using them in every subsequent phase.
+| Topic | What you'll learn |
+|---|---|
+| Evaluation datasets | Creating representative test cases |
+| Golden datasets | Maintaining trusted examples and expected outcomes |
+| Model evaluation | Measuring the quality of model outputs |
+| RAG evaluation | Separately testing retrieval and answer generation |
+| Agent evaluation | Testing tool selection and task completion |
+| LLM-as-a-judge | Using a model to assess outputs, with appropriate limitations |
+| Human evaluation | Collecting and applying human judgments |
+| Regression testing | Detecting when changes make a system worse |
+| Trace analysis | Inspecting the steps taken during a request |
+| Production feedback | Using real-world results to improve a system |
+
+Phase 6 — AI Agents and Agent Architectures
+Now we can begin building systems in which models use tools and participate in multi-step workflows.
+| Topic | What you'll learn |
+|---|---|
+| What is an agent? | Understanding the defining characteristics of AI agents |
+| Agent loops | The repeated cycle of model calls, tool execution, and results |
+| Workflows versus agents | When to use predefined logic versus model-directed decisions |
+| Tool integration | Connecting agents to databases, APIs, and application functions |
+| Agent state | Maintaining information across steps |
+| Agent memory | Managing useful information across interactions |
+| Planning and execution | Breaking tasks into steps and acting on them |
+| Human approval | Requiring confirmation for important actions |
+| Error recovery | Handling failed tools, repeated attempts, and incomplete tasks |
+| Single-agent systems | Building focused, task-oriented agents |
+| Multi-agent systems | Coordinating multiple agents when there is a clear benefit |
+
+Phase 7 — AI Integration, MCP, and Agent Tooling
+Your original curriculum includes MCP, agent skills, and AI gateways. I would retain all three, but teach them as part of a broader integration layer.
+| Topic | What you'll learn |
+|---|---|
+| Function calling | Defining functions that models can request |
+| Tool schemas | Describing tool inputs and outputs clearly |
+| MCP | Connecting AI applications to external tools and resources through a standard protocol |
+| MCP clients and servers | Understanding how MCP integrations fit together |
+| Agent skills | Packaging reusable instructions and task-specific workflows |
+| Connectors | Connecting agents to external applications and data |
+| AI gateways | Managing access to models and model providers |
+| Model routing | Selecting models based on requirements |
+| Provider fallbacks | Handling provider outages or unavailable models |
+| Multi-agent orchestration | Coordinating agents and their responsibilities |
+
+Phase 8 — AI Security and Red Teaming
+Security needs to be applied throughout the curriculum. This phase develops a more systematic understanding of how to evaluate and defend AI systems.
+| Topic | What you'll learn |
+|---|---|
+| Prompt injection | How untrusted content can manipulate model behavior |
+| Indirect prompt injection | Risks arising from documents, webpages, and retrieved content |
+| Data leakage | Preventing unauthorized exposure of sensitive information |
+| Tool permissions | Restricting what agents can access and change |
+| Output validation | Checking generated data before the application uses it |
+| Access control | Enforcing user and tenant permissions |
+| Sandboxing | Isolating potentially dangerous operations |
+| Abuse prevention | Restricting harmful or unauthorized usage |
+| AI red teaming | Testing systems for security and behavioral failures |
+| Security evaluations | Measuring whether safeguards work |
+| Risk management | Identifying, prioritizing, and documenting AI risks |
+
+Phase 9 — Production AI Architecture
+At this stage, we'll take the components we've built and learn how to turn them into dependable applications.
+| Topic | What you'll learn |
+|---|---|
+| Backend architecture | Structuring AI-powered services |
+| API design | Designing interfaces for users and other applications |
+| Database architecture | Storing application data, conversations, and task state |
+| Background jobs | Executing longer-running work outside ordinary request-response cycles |
+| Caching | Reducing repeated computation and unnecessary requests |
+| Streaming responses | Improving the responsiveness of applications |
+| Authentication | Verifying users and protecting access |
+| Rate limiting | Controlling usage and resource consumption |
+| Retries and timeouts | Handling unreliable dependencies |
+| Idempotency | Preventing unintended duplicate operations |
+| Resilience | Designing sensible fallbacks and recovery behavior |
+| System design | Balancing reliability, scalability, complexity, and cost |
+
+Phase 10 — Deployment, DevOps, MLOps, and LLMOps
+This phase connects application development to production operations.
+| Topic | What you'll learn |
+|---|---|
+| Docker | Packaging services into containers |
+| CI/CD | Automating testing and deployments |
+| Cloud deployment | Running AI applications on cloud infrastructure |
+| Environment management | Managing development, staging, and production |
+| Secrets management | Protecting credentials and API keys |
+| Logging | Recording relevant application events |
+| Monitoring | Tracking application health and failures |
+| Tracing | Following a request across its components |
+| LLMOps | Operating and improving applications built around language models |
+| MLOps | Managing the lifecycle of machine learning systems |
+| Model and prompt versioning | Tracking changes and their consequences |
+| Production evaluations | Detecting quality regressions |
+| Incident response | Investigating failures and restoring service |
+
+Phase 11 — AI Infrastructure, Inference, and Cost Optimization
+Now we'll examine what happens beneath the application layer.
+| Topic | What you'll learn |
+|---|---|
+| CPUs and GPUs | Their roles in general-purpose computing and AI workloads |
+| TPUs and NPUs | Specialized hardware for particular AI workloads |
+| CUDA | The programming and computing ecosystem for NVIDIA GPUs |
+| Inference | How trained models generate predictions |
+| Latency and throughput | Measuring responsiveness and processing capacity |
+| Batching | Processing multiple requests efficiently |
+| Quantization | Reducing model precision to improve efficiency in appropriate settings |
+| Model serving | Making models available through a service |
+| Self-hosted models | Running selected models on your own infrastructure |
+| Cloud infrastructure | Choosing compute and deployment resources |
+| Prompt caching | Reusing eligible prompt components to reduce latency or input costs |
+| Model routing | Selecting appropriate models for different tasks |
+| Cost optimization | Balancing expense, quality, and performance |
+
+Phase 12 — Model Adaptation and Advanced Machine Learning
+This is where we'll go deeper into machine learning.
+It comes later because we should first understand how to build, evaluate, and deploy systems using existing models.
+| Topic | What you'll learn |
+|---|---|
+| Machine learning fundamentals | Training data, validation data, test data, and generalization |
+| Optimization | Loss functions, gradients, and the basic principles of gradient descent |
+| PyTorch | Building and training neural networks |
+| Dataset preparation | Preparing and validating training examples |
+| Fine-tuning | Adapting pretrained models to particular tasks |
+| LoRA | Efficiently adapting selected model parameters |
+| Quantization-aware considerations | Understanding precision, efficiency, and quality trade-offs |
+| Knowledge distillation | Transferring useful behavior from larger models to smaller ones |
+| Reinforcement learning | Understanding rewards and learning through feedback |
+| LLM post-training | Exploring how models may be further trained to improve their behavior |
+| Model deployment | Serving and evaluating adapted models |
+
+Phase 13 — Advanced Specializations
+After completing the core engineering path, we can explore the areas most relevant to your interests and career objectives.
+| Specialization | Advanced topics |
+|---|---|
+| Advanced agents | Complex orchestration, multi-agent coordination, and long-running tasks |
+| Advanced retrieval | GraphRAG, hybrid retrieval optimization, and evolving knowledge systems |
+| Model engineering | Advanced fine-tuning, distillation, and training techniques |
+| Inference engineering | High-throughput serving, GPU optimization, and distributed inference |
+| Multimodal AI | Vision, audio, speech, and multimodal applications |
+| AI infrastructure | Model serving platforms, resource scheduling, and infrastructure optimization |
+| AI security | Advanced adversarial testing, isolation, and security evaluation |
+| AI platform engineering | Shared infrastructure, reusable components, and internal AI platforms |
