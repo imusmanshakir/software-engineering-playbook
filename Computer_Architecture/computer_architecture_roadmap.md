@@ -4,6 +4,23 @@
 >
 > **Learning approach:** Build each layer before moving to the next. Learn the concept, understand what happens underneath, test it with a small experiment, and explain it in your own words.
 
+| Phase | Subject                      | What you'll understand                                           |
+| ----- | ---------------------------- | ---------------------------------------------------------------- |
+| 1     | Computer Architecture        | How a computer works internally                                  |
+| 2     | Motherboard Architecture     | Chipsets, sockets, buses, controllers and connectors             |
+| 3     | CPU Architecture             | Cores, threads, cache, clock speeds, instruction sets            |
+| 4     | RAM Architecture             | DDR generations, channels, timings, ranks and bandwidth          |
+| 5     | Storage Technologies         | HDD, SATA SSD, NVMe, NAND, SLC, TLC, QLC                         |
+| 6     | GPU Architecture             | GPU cores, VRAM, CUDA, integrated vs dedicated graphics          |
+| 7     | Computer Networking Hardware | NIC, Ethernet, Wi-Fi, switches, routers and transceivers         |
+| 8     | Power Systems                | PSU, voltage, current, wattage, VRMs and power delivery          |
+| 9     | Cooling Systems              | Heat pipes, thermal paste, fans, heatsinks and liquid cooling    |
+| 10    | Firmware                     | BIOS, UEFI, POST, CMOS and bootloaders                           |
+| 11    | Hardware Interfaces          | USB, Thunderbolt, HDMI, DisplayPort, PCIe and SATA               |
+| 12    | Hardware Diagnostics         | Multimeters, POST cards, logic analyzers and diagnostic software |
+| 13    | Embedded Systems             | Microcontrollers, Arduino, ESP32, Raspberry Pi and sensors       |
+| 14    | Hardware Security            | TPM, Secure Boot, hardware attacks and firmware security         |
+
 ---
 
 ## Table of contents
@@ -20,15 +37,15 @@
 
 ## Roadmap at a glance
 
-| Phase | Subject | What you will understand |
-|---:|---|---|
-| 1 | **Semiconductor fundamentals** | Electricity, voltage, current, resistance, silicon, doping, PN junctions, transistors, MOSFETs, and CMOS. |
-| 2 | **Digital electronics** | Binary representation, logic gates, Boolean algebra, combinational circuits, adders, latches, flip-flops, registers, clocks, and finite-state machines. |
-| 3 | **Computer organization** | How a computer is assembled: datapath, ALU, control unit, registers, buses, instruction execution, and the fetch–decode–execute cycle. |
-| 4 | **Instruction sets and CPU architecture** | ISA, machine instructions, RISC vs. CISC, microarchitecture, pipelines, CPI, IPC, superscalar execution, branch prediction, out-of-order execution, multicore CPUs, and SMT. |
-| 5 | **Memory architecture** | SRAM, DRAM, cache levels, cache mapping, cache misses, locality, memory channels, bandwidth, latency, virtual memory, paging, TLBs, and cache coherence. |
-| 6 | **Storage and I/O architecture** | HDDs, NAND flash, SSD controllers, SATA, NVMe, PCIe, interrupts, DMA, buses, and communication between the CPU and peripheral devices. |
-| 7 | **Performance and power engineering** | Benchmarking, profiling, latency, throughput, speedup, Amdahl's Law, bottlenecks, power limits, thermal design, and thermal throttling. |
+| Phase | Subject                                   | What you will understand                                                                                                                                                     |
+| ----: | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|     1 | **Semiconductor fundamentals**            | Electricity, voltage, current, resistance, silicon, doping, PN junctions, transistors, MOSFETs, and CMOS.                                                                    |
+|     2 | **Digital electronics**                   | Binary representation, logic gates, Boolean algebra, combinational circuits, adders, latches, flip-flops, registers, clocks, and finite-state machines.                      |
+|     3 | **Computer organization**                 | How a computer is assembled: datapath, ALU, control unit, registers, buses, instruction execution, and the fetch–decode–execute cycle.                                       |
+|     4 | **Instruction sets and CPU architecture** | ISA, machine instructions, RISC vs. CISC, microarchitecture, pipelines, CPI, IPC, superscalar execution, branch prediction, out-of-order execution, multicore CPUs, and SMT. |
+|     5 | **Memory architecture**                   | SRAM, DRAM, cache levels, cache mapping, cache misses, locality, memory channels, bandwidth, latency, virtual memory, paging, TLBs, and cache coherence.                     |
+|     6 | **Storage and I/O architecture**          | HDDs, NAND flash, SSD controllers, SATA, NVMe, PCIe, interrupts, DMA, buses, and communication between the CPU and peripheral devices.                                       |
+|     7 | **Performance and power engineering**     | Benchmarking, profiling, latency, throughput, speedup, Amdahl's Law, bottlenecks, power limits, thermal design, and thermal throttling.                                      |
 
 ---
 
@@ -358,14 +375,14 @@ These terms are related, but they are not identical:
 
 Use these projects to connect the phases rather than studying every topic in isolation.
 
-| Project | Related phases | What you will build or investigate |
-|---|---|---|
-| **1. Logic-gate toolkit** | 1–2 | Simulate an inverter, basic gates, a half adder, and a full adder. |
-| **2. Tiny CPU** | 2–3 | Build or simulate a small CPU with registers, an ALU, a program counter, and a few instructions. |
-| **3. Assembly explorer** | 3–4 | Compile small C/C++ programs and connect source statements to assembly instructions. |
-| **4. Cache and locality experiment** | 4–5 | Measure how sequential and random memory access patterns affect execution time. |
-| **5. Storage investigation** | 6 | Inspect an SSD's interface, health indicators, and sequential/random performance. |
-| **6. Laptop performance report** | 4–7 | Benchmark a laptop, monitor temperature and frequency, and explain its performance limits. |
+| Project                              | Related phases | What you will build or investigate                                                               |
+| ------------------------------------ | -------------- | ------------------------------------------------------------------------------------------------ |
+| **1. Logic-gate toolkit**            | 1–2            | Simulate an inverter, basic gates, a half adder, and a full adder.                               |
+| **2. Tiny CPU**                      | 2–3            | Build or simulate a small CPU with registers, an ALU, a program counter, and a few instructions. |
+| **3. Assembly explorer**             | 3–4            | Compile small C/C++ programs and connect source statements to assembly instructions.             |
+| **4. Cache and locality experiment** | 4–5            | Measure how sequential and random memory access patterns affect execution time.                  |
+| **5. Storage investigation**         | 6              | Inspect an SSD's interface, health indicators, and sequential/random performance.                |
+| **6. Laptop performance report**     | 4–7            | Benchmark a laptop, monitor temperature and frequency, and explain its performance limits.       |
 
 ---
 
