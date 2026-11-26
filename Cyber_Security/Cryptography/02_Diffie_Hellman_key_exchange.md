@@ -52,3 +52,6 @@ K = 19^6 mod 23 = 2
 
 Bob's shared secret:
 K = 8^15 mod 23 = 2
+
+###### Note
+With \(p = 23\), testing values one by one took only 6 steps. In real-world Diffie-Hellman, \(p\) is typically a 2048-bit prime number (roughly 617 decimal digits long—which is likely where the "2048" in your notes came from). Trying to brute-force \(a\) at that scale is computationally impossible, which is what keeps the discrete logarithm problem secure.

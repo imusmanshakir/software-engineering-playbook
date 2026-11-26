@@ -31,11 +31,11 @@ L = -ln(p)
 
 The model should predict a probability close to 1.
 
-| Predicted Probability (p) | Loss |
-|---:|---:|
-| 0.90 | 0.105 |
-| 0.50 | 0.693 |
-| 0.01 | 4.605 |
+| Predicted Probability (p) |  Loss |
+| ------------------------: | ----: |
+|                      0.90 | 0.105 |
+|                      0.50 | 0.693 |
+|                      0.01 | 4.605 |
 
 **Interpretation:** The smaller the predicted probability of the correct class, the larger the loss.
 
@@ -47,11 +47,11 @@ L = -ln(1 - p)
 
 The model should predict a probability close to 0.
 
-| Predicted Probability (p) | Loss |
-|---:|---:|
-| 0.10 | 0.105 |
-| 0.50 | 0.693 |
-| 0.99 | 4.605 |
+| Predicted Probability (p) |  Loss |
+| ------------------------: | ----: |
+|                      0.10 | 0.105 |
+|                      0.50 | 0.693 |
+|                      0.99 | 4.605 |
 
 **Interpretation:** The closer the predicted probability is to 1 when the actual label is 0, the larger the loss.
 
@@ -68,7 +68,7 @@ Binary cross-entropy heavily penalizes predictions that assign very low probabil
 For a dataset containing N training examples, the average binary cross-entropy loss is:
 
 L_avg = -(1/N) * sum(i = 1 to N) [
-    y_i * ln(p_i) + (1 - y_i) * ln(1 - p_i)
+y_i * ln(p_i) + (1 - y_i) * ln(1 - p_i)
 ]
 
 ### Variables
@@ -99,7 +99,6 @@ During training, the model's parameters are updated to reduce this loss, typical
 A **loss function** measures how poorly a model's predictions match the actual targets.
 
 An **optimizer** uses information derived from the loss to update the model's parameters and improve its predictions.
-
 
 ## Classification
 
