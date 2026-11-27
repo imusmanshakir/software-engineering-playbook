@@ -5,7 +5,7 @@
 They are not mutually exclusive. A composite key can also be a candidate key.
 1. Candidate key
 A candidate key is the smallest possible set of column(s) that can uniquely identify every row in a table.
-
+Important: A primary key is not a completely different key from a candidate key. It is simply the candidate key we selected.
 Consider a Students table:
 StudentID	  Email	           Name
  101	    ali@gmail.com	    Ali
@@ -47,3 +47,5 @@ Must be minimal?	Yes	Not necessarily, unless it is also a candidate key
 Interview takeaway
 
 A candidate key is defined by uniqueness and minimality, whereas a composite key is defined by having multiple attributes. A composite key can also be a candidate key when it is minimal and uniquely identifies each record.
+
+2. #
