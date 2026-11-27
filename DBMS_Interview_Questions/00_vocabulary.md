@@ -1,2 +1,3 @@
 Functional dependency.
-Aggregators in SQL
+Clauses and Aggregators in SQL(Please have a good definition of them)
+Attribute Closure
