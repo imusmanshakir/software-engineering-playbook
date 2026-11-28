@@ -48,4 +48,4 @@ Interview takeaway
 
 A candidate key is defined by uniqueness and minimality, whereas a composite key is defined by having multiple attributes. A composite key can also be a candidate key when it is minimal and uniquely identifies each record.
 
-2. #
+2. ###

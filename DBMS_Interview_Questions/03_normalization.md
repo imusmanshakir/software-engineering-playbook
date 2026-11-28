@@ -69,7 +69,7 @@ Split the information into three tables.
 |     2      |    101    |   A   |
 
 Now every non-key attribute depends on the whole key of its table.
-Remember
+- Remember
 Partial dependency is the key concept for 2NF. It is relevant when a candidate key consists of multiple attributes.
 
  3. ##### Third Normal Form (3NF)
