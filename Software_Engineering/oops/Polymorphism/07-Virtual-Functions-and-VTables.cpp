@@ -1,3 +1,5 @@
+// A virtual function is a member function in a base class that you expect to redefine in derived or child classes.
+// It enables runtime polymorphism (dynamic dispatch), ensuring that the correct function is called for an object regardless of the type of reference or pointer used to make the call.
 #include <iostream>
 using namespace std;
 
