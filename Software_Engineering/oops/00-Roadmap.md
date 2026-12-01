@@ -13,3 +13,9 @@ A function declared inside a class is called a member function (also commonly ca
 ##### non-static member functions.
 ##### Static data members
 #### Abstract class
+#### dynamic dispatch
+#### Static binding vs dynamic binding
+
+
+
+Dog* ptr = &dog;
