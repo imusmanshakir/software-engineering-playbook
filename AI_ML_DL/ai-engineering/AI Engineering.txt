@@ -1,92 +1,66 @@
 ## Phase 0 — Programming foundations
-
 Estimated: 2–3 weeks
-
 You already have software-development experience. Do not waste months learning programming from scratch.
-
 Focus on becoming comfortable with Python as a scientific computing language.
-
-| Topic    | What to learn                                         |
-| :------: | :---------------------------------------------------- |
-| Python   | Functions, classes, decorators, generators, exceptions |
-| NumPy    | Arrays, dimensions, broadcasting, vectorization       |
-| Pandas   | DataFrames, filtering, grouping, aggregation          |
+| Topic      | What to learn                                         |
+| :--------: | :---------------------------------------------------- |
+| Python     | Functions, classes, decorators, generators, exceptions |
+| NumPy      | Arrays, dimensions, broadcasting, vectorization       |
+| Pandas     | DataFrames, filtering, grouping, aggregation          |
 | Matplotlib | Plotting, distributions, visualizations             |
-| Jupyter  | Notebooks and experimentation                         |
-| SQL      | Filtering, joins, aggregation, grouping               |
-| Tools    | Git, Linux, virtual environments                      |
-
+| Jupyter    | Notebooks and experimentation                         |
+| SQL        | Filtering, joins, aggregation, grouping               |
+| Tools      | Git, Linux, virtual environments                      |
 Practical outcome: Take a raw dataset, clean it, analyze it, visualize it and extract meaningful conclusions.
-
 ## Phase 1 — Mathematics for AI/ML
-
 Estimated: 6–8 weeks
-
 This is where you need to build a solid foundation. You don't need to become a mathematician, but you must understand the mathematics behind model training.
-
 ### A. Linear algebra
-
-* Scalars, vectors and matrices.
-* Matrix operations and multiplication.
-* Dot products and vector projections.
-* Transpose and inverse.
-* Linear transformations.
-* Eigenvalues and eigenvectors.
-* Singular Value Decomposition (SVD).
-
+- Scalars, vectors and matrices.
+- Matrix operations and multiplication.
+- Dot products and vector projections.
+- Transpose and inverse.
+- Linear transformations.
+- Eigenvalues and eigenvectors.
+- Singular Value Decomposition (SVD).
 Why? Neural networks perform large amounts of matrix and vector operations. Embeddings, dimensionality reduction and attention also rely heavily on linear algebra.
-
 ### B. Calculus
-
-* Functions and graphs.
-* Limits and continuity.
-* Derivatives.
-* Partial derivatives.
-* Chain rule.
-* Gradients.
-* Gradient descent.
-* Multivariable calculus.
-
+- Functions and graphs.
+- Limits and continuity.
+- Derivatives.
+- Partial derivatives.
+- Chain rule.
+- Gradients.
+- Gradient descent.
+- Multivariable calculus.
 Why? Models need to adjust their parameters to minimize errors. Calculus helps explain how those adjustments happen.
-
 ### C. Probability and statistics
-
-* Random variables.
-* Probability distributions.
-* Conditional probability.
-* Bayes' theorem.
-* Mean, median and variance.
-* Standard deviation.
-* Covariance and correlation.
-* Normal distribution.
-* Sampling.
-* Maximum likelihood estimation.
-* Hypothesis testing.
-
+- Random variables.
+- Probability distributions.
+- Conditional probability.
+- Bayes' theorem.
+- Mean, median and variance.
+- Standard deviation.
+- Covariance and correlation.
+- Normal distribution.
+- Sampling.
+- Maximum likelihood estimation.
+- Hypothesis testing.
 Why? ML deals with uncertainty, noisy data, predictions and statistical relationships.
-
 ### D. Optimization
-
-* Objective functions.
-* Loss functions.
-* Convexity.
-* Gradient descent.
-* Stochastic gradient descent.
-* Learning rates.
-* Local and global minima.
-
+- Objective functions.
+- Loss functions.
+- Convexity.
+- Gradient descent.
+- Stochastic gradient descent.
+- Learning rates.
+- Local and global minima.
 Why? Training a model is fundamentally an optimization problem.
-
 Important: Study mathematics alongside implementation. Don't spend six months studying mathematics without training a single model.
-
 ## Phase 2 — Data science and data engineering foundations
-
 Estimated: 3–4 weeks
-
 A model is only as useful as the data and evaluation process behind it.
-
 Learn:
-
 1. Data collection and ingestion.
 2. Data cleaning and missing values.
 3. Exploratory Data Analysis (EDA).
@@ -97,97 +71,72 @@ Learn:
 8. Training, validation and test splits.
 9. Data leakage.
 10. Data preprocessing pipelines.
-
 Libraries:
-
-* NumPy
-* Pandas
-* Matplotlib
-* Seaborn
-* Scikit-learn
-
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
 Project: Analyze a real-world business dataset. Identify patterns, explain your findings and prepare the data for machine learning.
-
 ## Phase 3 — Classical machine learning
-
 Estimated: 8–10 weeks
-
 This is where you start properly learning ML.
-
 ### A. Supervised learning
-
-| Algorithm           | Purpose                        |
-| :-----------------: | :----------------------------- |
-| Linear Regression   | Predict continuous values        |
-| Polynomial Regression | Model nonlinear relationships |
-| Logistic Regression | Classification                 |
-| K-Nearest Neighbors | Similarity-based prediction    |
-| Decision Trees      | Rule-based prediction          |
-| Random Forest       | Ensemble learning              |
+| Algorithm               | Purpose                        |
+| :---------------------: | :----------------------------- |
+| Linear Regression       | Predict continuous values        |
+| Polynomial Regression   | Model nonlinear relationships |
+| Logistic Regression     | Classification                 |
+| K-Nearest Neighbors     | Similarity-based prediction    |
+| Decision Trees          | Rule-based prediction          |
+| Random Forest           | Ensemble learning              |
 | Support Vector Machines | Classification and regression |
-| Naive Bayes         | Probabilistic classification   |
-| Gradient Boosting   | Powerful predictive models     |
-
+| Naive Bayes             | Probabilistic classification   |
+| Gradient Boosting       | Powerful predictive models     |
 Learn XGBoost and LightGBM after understanding decision trees and boosting.
-
 ### B. Unsupervised learning
-
-* K-Means clustering.
-* Hierarchical clustering.
-* DBSCAN.
-* Principal Component Analysis (PCA).
-* Dimensionality reduction.
-
+- K-Means clustering.
+- Hierarchical clustering.
+- DBSCAN.
+- Principal Component Analysis (PCA).
+- Dimensionality reduction.
 ### C. Model evaluation
-
-* Accuracy.
-* Precision.
-* Recall.
-* F1-score.
-* Confusion matrix.
-* ROC-AUC.
-* Mean Absolute Error.
-* Mean Squared Error.
-* Cross-validation.
-* Bias-variance tradeoff.
-* Overfitting and underfitting.
-
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+- ROC-AUC.
+- Mean Absolute Error.
+- Mean Squared Error.
+- Cross-validation.
+- Bias-variance tradeoff.
+- Overfitting and underfitting.
 ### D. Essential ML concepts
-
-* Regularization (L1 and L2).
-* Hyperparameter tuning.
-* Feature selection.
-* Imbalanced datasets.
-* Decision boundaries.
-* Model interpretability.
-
+- Regularization (L1 and L2).
+- Hyperparameter tuning.
+- Feature selection.
+- Imbalanced datasets.
+- Decision boundaries.
+- Model interpretability.
 Projects:
-
 1. House price prediction.
 2. Customer churn prediction.
 3. Spam email classification.
 4. Customer segmentation.
-
 Don't merely import an algorithm from Scikit-learn and call it machine learning. Understand what the algorithm is doing, why it works and when it fails.
-
 ## Phase 4 — Understand ML under the hood
-
 Estimated: 4–6 weeks
-
 This phase separates someone who knows ML libraries from someone who understands machine learning.
-
 Implement these yourself using NumPy:
-
-* Linear regression.
-* Logistic regression.
-* Mean squared error.
-* Gradient descent.
-* K-Means.
-* A simple neural network.
-* Backpropagation.
-
+- Linear regression.
+- Logistic regression.
+- Mean squared error.
+- Gradient descent.
+- K-Means.
+- A simple neural network.
+- Backpropagation.
 Understand the following training process:
-
 Input data
 Features and labels
 Model
@@ -197,32 +146,24 @@ Measures prediction error
 Optimization
 Gradients and parameter updates
 Repeat until training converges
-
 Understand how data moves through the model, how errors are calculated and how weights are updated.
-
 ## Phase 5 — Deep learning
-
 Estimated: 8–10 weeks
-
 Now move from traditional algorithms to neural networks.
-
 ### A. Neural network fundamentals
-
-* Artificial neurons.
-* Weights and biases.
-* Layers.
-* Activation functions.
-* Forward propagation.
-* Loss functions.
-* Backpropagation.
-* Gradient descent.
-* Optimizers: SGD, Adam, AdamW.
-* Initialization.
-* Dropout.
-* Batch normalization.
-
+- Artificial neurons.
+- Weights and biases.
+- Layers.
+- Activation functions.
+- Forward propagation.
+- Loss functions.
+- Backpropagation.
+- Gradient descent.
+- Optimizers: SGD, Adam, AdamW.
+- Initialization.
+- Dropout.
+- Batch normalization.
 ### B. Neural network architectures
-
 | Architecture   | Main application                      |
 | :------------: | :------------------------------------ |
 | MLP            | General-purpose learning              |
@@ -232,80 +173,52 @@ Now move from traditional algorithms to neural networks.
 | Transformers   | Language, vision and multimodal AI    |
 | Autoencoders   | Representation learning               |
 | GANs           | Generative modeling                   |
-
 ### C. Learn PyTorch
-
 Make PyTorch your primary deep-learning framework.
-
 Learn:
-
-* Tensors.
-* Tensor operations.
-* Autograd.
-* Computation graphs.
-* Datasets and DataLoaders.
-* Building neural networks.
-* Training loops.
-* Model evaluation.
-* Saving and loading models.
-* GPU acceleration.
-
+- Tensors.
+- Tensor operations.
+- Autograd.
+- Computation graphs.
+- Datasets and DataLoaders.
+- Building neural networks.
+- Training loops.
+- Model evaluation.
+- Saving and loading models.
+- GPU acceleration.
 At this stage, build an image classifier and a text classifier.
-
 ## Phase 6 — Choose an AI specialization
-
 Choose after building the foundation
-
 Do not attempt to become an expert in every AI domain simultaneously.
-
 Here are the major directions:
-
 Generative AI Basics — Foundations of LLM and Prompt Engineering | by Asjad Sohail | Medium
-
 1. NLP and Language AI
 Text classification, tokenization, embeddings, transformers, language models, SLMs and LLMs.
-
 Mobileye Careers
-
 2. Computer Vision
 Image classification, object detection, segmentation, image generation and visual understanding.
-
 Black Forest Labs发布7B机器人模型FLUX 3 Action，登顶基准背后的工程账 - ic.work
-
 3. Robotics and Reinforcement Learning
 Robot perception, control systems, reinforcement learning, simulation and autonomous behavior.
-
 음성인식에 필요한 기초개념 1
-
 4. Speech and Audio AI
 Speech recognition, text-to-speech, audio classification and multimodal audio processing.
-
 Time Series Forecasting with ARIMA, Prophet, XGBoost on Microsoft Stock | Dilrabo Khidirova posted on the topic | LinkedIn
-
 5. Time-Series and Recommendation Systems
 Forecasting, anomaly detection, personalized recommendations and sequential prediction.
-
 You can study multiple domains eventually, but select one as your initial specialization.
-
 ## Phase 7 — Modern generative AI and LLMs
-
 Estimated: 6–8 weeks
-
 This is an important stage if you want to build modern AI products and eventually work with smaller language models.
-
 ### A. NLP fundamentals
-
-* Text preprocessing.
-* Tokenization.
-* Word embeddings.
-* Semantic similarity.
-* Sequence modeling.
-* Attention mechanisms.
-
+- Text preprocessing.
+- Tokenization.
+- Word embeddings.
+- Semantic similarity.
+- Sequence modeling.
+- Attention mechanisms.
 ### B. Transformers
-
 Understand the original Transformer architecture:
-
 1. Encoder and decoder.
 2. Self-attention.
 3. Query, Key and Value (Q, K, V).
@@ -315,106 +228,83 @@ Understand the original Transformer architecture:
 7. Feed-forward networks.
 8. Residual connections.
 9. Layer normalization.
-
 ### C. Large Language Models
-
-* What is an LLM?
-* Model parameters.
-* Pretraining.
-* Next-token prediction.
-* Training datasets.
-* Supervised fine-tuning.
-* Instruction tuning.
-* Preference optimization.
-* Inference and decoding.
-* Temperature, top-k and top-p sampling.
-* Context windows.
-* KV cache.
-* Quantization.
-
+- What is an LLM?
+- Model parameters.
+- Pretraining.
+- Next-token prediction.
+- Training datasets.
+- Supervised fine-tuning.
+- Instruction tuning.
+- Preference optimization.
+- Inference and decoding.
+- Temperature, top-k and top-p sampling.
+- Context windows.
+- KV cache.
+- Quantization.
 ### D. Small Language Models (SLMs)
-
-* Model architecture and parameter count.
-* Distillation.
-* LoRA and QLoRA.
-* Parameter-efficient fine-tuning.
-* Model compression.
-* Quantization.
-* Deployment on limited hardware.
-* Evaluation of smaller models.
-
+- Model architecture and parameter count.
+- Distillation.
+- LoRA and QLoRA.
+- Parameter-efficient fine-tuning.
+- Model compression.
+- Quantization.
+- Deployment on limited hardware.
+- Evaluation of smaller models.
 Projects:
-
-* Train a small language model on a toy dataset.
-* Fine-tune a pretrained text classifier.
-* Build a domain-specific language model application.
-* Compare two models on accuracy, latency and memory consumption.
-
+- Train a small language model on a toy dataset.
+- Fine-tune a pretrained text classifier.
+- Build a domain-specific language model application.
+- Compare two models on accuracy, latency and memory consumption.
 ## Phase 8 — AI application engineering
-
 Estimated: 5–7 weeks
-
 This is where machine learning knowledge starts becoming useful software products.
-
 Learn these concepts in sequence:
-
-| Topic           | What you should understand                               |
-| :-------------: | :------------------------------------------------------ |
-| Embeddings      | Converting information into numerical representations     |
+| Topic            | What you should understand                               |
+| :--------------: | :------------------------------------------------------ |
+| Embeddings       | Converting information into numerical representations     |
 | Vector databases | Storing and retrieving vector representations         |
-| RAG             | Retrieving external knowledge before generating answers  |
-| Hybrid search   | Combining keyword and semantic retrieval                |
-| Reranking       | Improving retrieved document relevance                  |
-| AI agents       | Models interacting with tools and environments          |
-| Tool calling    | Connecting models to external functions                 |
-| MCP             | Standardized communication between AI systems and tools |
-| AI memory       | Managing persistent information and context             |
-| Multimodal AI   | Working with text, images, audio and video              |
-| AI evaluation   | Measuring quality, reliability and failure cases        |
-
+| RAG              | Retrieving external knowledge before generating answers  |
+| Hybrid search    | Combining keyword and semantic retrieval                |
+| Reranking        | Improving retrieved document relevance                  |
+| AI agents        | Models interacting with tools and environments          |
+| Tool calling     | Connecting models to external functions                 |
+| MCP              | Standardized communication between AI systems and tools |
+| AI memory        | Managing persistent information and context             |
+| Multimodal AI    | Working with text, images, audio and video              |
+| AI evaluation    | Measuring quality, reliability and failure cases        |
 Also study:
-
-* Prompt injection.
-* Hallucinations.
-* Guardrails.
-* Context management.
-* Observability.
-* Evaluation datasets.
-* Cost and latency optimization.
-
+- Prompt injection.
+- Hallucinations.
+- Guardrails.
+- Context management.
+- Observability.
+- Evaluation datasets.
+- Cost and latency optimization.
 A critical distinction: an application using an LLM API is not the same thing as engineering an LLM. Learn both, but understand which layer you're working on.
-
 Projects:
-
 1. Document-based RAG system.
 2. AI research assistant with tools.
 3. Multi-step AI workflow.
 4. Domain-specific AI assistant with evaluation and monitoring.
-
 ## Phase 9 — MLOps and deployment
-
 Estimated: 4–6 weeks
-
 You already have an interest in backend engineering and DevOps. This is where those skills become particularly valuable.
-
 Learn:
-
-* Model serialization.
-* FastAPI model serving.
-* Docker.
-* MLflow for experiment tracking.
-* Dataset and model versioning.
-* CI/CD pipelines.
-* Cloud deployment.
-* Model monitoring.
-* Data drift and concept drift.
-* Model retraining.
-* Batch versus real-time inference.
-* GPU-based deployment.
-* Model performance monitoring.
-
+- Model serialization.
+- FastAPI model serving.
+- Docker.
+- MLflow for experiment tracking.
+- Dataset and model versioning.
+- CI/CD pipelines.
+- Cloud deployment.
+- Model monitoring.
+- Data drift and concept drift.
+- Model retraining.
+- Batch versus real-time inference.
+- GPU-based deployment.
+- Model performance monitoring.
 Understand the complete production workflow:
-
 Data collection
 Data preprocessing
 Model training
@@ -422,79 +312,57 @@ Model evaluation
 Model registration
 Deployment
 Monitoring and feedback
-
 A simplified production ML lifecycle
-
 Capstone: Build an ML model, expose it through FastAPI, containerize it, deploy it and monitor its predictions.
-
 ## Phase 10 — AI infrastructure and inference engineering
-
 Advanced specialization
-
 This is not mandatory for every AI engineer, but it is important if you eventually want to build and optimize your own models and inference infrastructure.
-
 ### A. Computing fundamentals
-
-* CPU versus GPU.
-* GPU architecture.
-* GPU memory and VRAM.
-* Parallel computing.
-* CUDA fundamentals.
-* Tensor cores.
-* Memory bandwidth.
-* Distributed computing.
-
+- CPU versus GPU.
+- GPU architecture.
+- GPU memory and VRAM.
+- Parallel computing.
+- CUDA fundamentals.
+- Tensor cores.
+- Memory bandwidth.
+- Distributed computing.
 ### B. Model inference
-
-* Training versus inference.
-* Prefill versus decoding.
-* KV cache management.
-* Continuous batching.
-* Quantization.
-* Speculative decoding.
-* Throughput versus latency.
-* Memory optimization.
-
+- Training versus inference.
+- Prefill versus decoding.
+- KV cache management.
+- Continuous batching.
+- Quantization.
+- Speculative decoding.
+- Throughput versus latency.
+- Memory optimization.
 ### C. Inference infrastructure
-
 Explore:
-
-* vLLM.
-* SGLang.
-* Hugging Face TGI.
-* TensorRT-LLM.
-* GPU clusters.
-* Tensor parallelism.
-* Pipeline parallelism.
-
+- vLLM.
+- SGLang.
+- Hugging Face TGI.
+- TensorRT-LLM.
+- GPU clusters.
+- Tensor parallelism.
+- Pipeline parallelism.
 Understand what problem each technology solves before learning how to operate it.
-
 ## Phase 11 — AI research and advanced engineering
-
 Long-term development
-
 Eventually, move beyond using existing models and learn how to investigate and improve them.
-
 Study:
-
-* Reading research papers.
-* Reproducing published experiments.
-* Designing experiments.
-* Ablation studies.
-* Benchmarking.
-* Statistical significance.
-* Model architecture modifications.
-* Training efficiency.
-* Research writing.
-* Open-source contributions.
-
+- Reading research papers.
+- Reproducing published experiments.
+- Designing experiments.
+- Ablation studies.
+- Benchmarking.
+- Statistical significance.
+- Model architecture modifications.
+- Training efficiency.
+- Research writing.
+- Open-source contributions.
 Read papers gradually, starting with foundational work before attempting recent research.
-
 Some important papers to study include:
-
-* Attention Is All You Need.
-* Deep Residual Learning for Image Recognition.
-* BERT: Pre-training of Deep Bidirectional Transformers.
-* Language Models are Few-Shot Learners.
-
+- Attention Is All You Need.
+- Deep Residual Learning for Image Recognition.
+- BERT: Pre-training of Deep Bidirectional Transformers.
+- Language Models are Few-Shot Learners.
 The objective is to develop the ability to understand a research contribution, reproduce it and critically evaluate its limitations.

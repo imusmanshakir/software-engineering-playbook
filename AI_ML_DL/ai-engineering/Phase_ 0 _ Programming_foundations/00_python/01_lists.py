@@ -1,1 +1,0 @@
-students = ["Ali", "Usman", "Ahmed"]
