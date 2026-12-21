@@ -1,3 +1,4 @@
+https://chatgpt.com/s/p_6b29400ce25481919a308e96784d7f92
 ### What is Gradient Descent?
 Gradient Descent is an optimization algorithm that repeatedly adjusts a model's parameters to minimize its cost function.
 
@@ -24,5 +25,64 @@ In machine learning:
 - The bottom represents the minimum cost.
 
 The Gradient Descent Formula
-Here is the most important formula in this lesson:
+Here is the most important formula in this lesson:  `w := w - alpha * (dJ(w) / dw)`
+The formula says:
 
+New weight = Old weight − (Learning rate × Gradient)
+
+Remember our previous example:
+- Current weight = 0
+- Learning rate = 0.1
+- Gradient = -4.67
+Substitute:
+\[
+w:=0-0.1(-4.67)
+\]
+
+What is Learning Rate (α)?
+You might wonder why we multiply the gradient by alpha.
+
+Alpha is called the Learning Rate.
+
+It controls how big a step our algorithm takes when updating its parameters.
+
+Imagine walking down a hill.
+
+You have two choices:
+
+A. Very Small Steps
+
+You take tiny steps toward the bottom.
+
+You'll eventually get there, but it might take many steps.
+
+B. Very Large Steps
+
+You take enormous steps.
+
+You might jump over the bottom repeatedly and fail to settle down.
+
+This is exactly what can happen with Gradient Descent.
+
+| Iteration | Weight (w) | Cost J(w) |
+|----------:|-----------:|----------:|
+|         0 |      0.000 |     2.333 |
+|         1 |      0.467 |     0.664 |
+|         2 |      0.716 |     0.189 |
+|         3 |      0.848 |     0.054 |
+|         4 |      0.919 |     0.015 |
+|         5 |      0.957 |     0.004 |
+
+Look at the table!
+
+Our weight is gradually approaching 1, and our cost is continuously decreasing.This is Gradient Descent in action.We started with a bad parameter value, repeatedly calculated the gradient, updated the parameter, and gradually reduced the cost.
+
+
+| Concept          | What you should remember                                   |
+| :--------------- | :--------------------------------------------------------- |
+| Gradient Descent | Optimization algorithm that minimizes cost.                |
+| Gradient         | Tells us the direction and steepness of change.            |
+| Derivative       | Measures how a function changes with respect to a parameter. |
+| Learning Rate    | Controls the size of parameter updates.                    |
+| Iteration        | One repetition of the update process.                      |
+| Convergence      | When the algorithm approaches a stable minimum.            |
