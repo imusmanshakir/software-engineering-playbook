@@ -1,0 +1,56 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Datasets & large data files (prevent bloating Git)
+data/
+datasets/
+*.csv
+*.parquet
+*.tsv
+*.xlsx
+*.json
+*.zip
+*.tar.gz
+
+# Trained models & weights
+models/
+checkpoints/
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.safetensors
+
+# ML experiment tracking & logs
+mlruns/
+wandb/
+logs/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
