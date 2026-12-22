@@ -1,4 +1,20 @@
 https://chatgpt.com/s/p_6b29400ce25481919a308e96784d7f92
+Linear Regression Model:
+f_w,b(x) = wx + b
+
+Cost Function:
+J(w, b) = (1 / 2m) * Σ [from i=1 to m] (f_w,b(x^(i)) - y^(i))^2
+
+Gradient Descent Algorithm:
+repeat until convergence {
+    w = w - α * (∂/∂w) J(w, b)
+    b = b - α * (∂/∂b) J(w, b)
+}
+
+Partial Derivatives (Expanded):
+(∂/∂w) J(w, b) = (1 / m) * Σ [from i=1 to m] (f_w,b(x^(i)) - y^(i)) * x^(i)
+(∂/∂b) J(w, b) = (1 / m) * Σ [from i=1 to m] (f_w,b(x^(i)) - y^(i))
+
 ### What is Gradient Descent?
 Gradient Descent is an optimization algorithm that repeatedly adjusts a model's parameters to minimize its cost function.
 
