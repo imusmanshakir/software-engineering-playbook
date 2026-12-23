@@ -1,0 +1,4 @@
+- Linear Regression
+- Polynomial Regression
+- Decision Tree Regression
+- Random Forest Regression
